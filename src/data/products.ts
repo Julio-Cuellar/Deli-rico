@@ -1,0 +1,58 @@
+import type { Product } from '../types';
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Pastel de Chocolate',
+    description: 'Delicioso pastel de chocolate con crema de mantequilla',
+    category: 'cumpleaños',
+    price: 'Desde $450',
+    imageUrl: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500',
+    featured: true,
+  },
+  {
+    id: '2',
+    name: 'Pastel de Boda Elegante',
+    description: 'Pastel de 3 pisos decorado con flores comestibles',
+    category: 'bodas',
+    price: 'Desde $1,200',
+    imageUrl: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=500',
+    featured: true,
+  },
+  {
+    id: '3',
+    name: 'Cupcakes Variados',
+    description: 'Set de 12 cupcakes con diferentes sabores',
+    category: 'cupcakes',
+    price: 'Desde $280',
+    imageUrl: 'https://images.unsplash.com/photo-1587668178277-295251f900ce?w=500',
+    featured: true,
+  },
+  {
+    id: '4',
+    name: 'Pastel Red Velvet',
+    description: 'Pastel red velvet con frosting de queso crema',
+    category: 'cumpleaños',
+    price: 'Desde $500',
+    imageUrl: 'https://images.unsplash.com/photo-1586985289688-ca3cf47d3e6e?w=500',
+    featured: false,
+  },
+  {
+    id: '5',
+    name: 'Pastel de Tres Leches',
+    description: 'Tradicional pastel de tres leches decorado con fruta fresca',
+    category: 'postres',
+    price: 'Desde $380',
+    imageUrl: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500',
+    featured: false,
+  },
+  {
+    id: '6',
+    name: 'Pastel Personalizado',
+    description: 'Diseño completamente personalizado para tu evento',
+    category: 'eventos',
+    price: 'Cotización',
+    imageUrl: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=500',
+    featured: false,
+  },
+];
