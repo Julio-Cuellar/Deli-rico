@@ -65,27 +65,22 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <FaMapMarkerAlt className="text-primary mt-1 flex-shrink-0" />
                 <span className="text-gray-400 text-sm">
-                  Puebla, Puebla, México
+                  San Martín Texmelucan de Labastida, Puebla, México
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <FaPhone className="text-primary flex-shrink-0" />
-                <a href="tel:+5212221234567" className="text-gray-400 text-sm hover:text-primary transition">
-                  (222) 123-4567
+                <a href="tel:+522481059236" className="text-gray-400 text-sm hover:text-primary transition">
+                  (248) 1059236
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <FaWhatsapp className="text-primary flex-shrink-0" />
-                <a href="https://wa.me/5212221234567" className="text-gray-400 text-sm hover:text-primary transition">
+                <a href="https://wa.me/522481059236" className="text-gray-400 text-sm hover:text-primary transition">
                   WhatsApp
                 </a>
               </li>
-              <li className="flex items-center gap-3">
-                <FaEnvelope className="text-primary flex-shrink-0" />
-                <a href="mailto:contacto@delirico.com" className="text-gray-400 text-sm hover:text-primary transition">
-                  contacto@delirico.com
-                </a>
-              </li>
+
             </ul>
           </div>
 
@@ -143,7 +138,7 @@ export function Footer() {
               © {new Date().getFullYear()} Deli Rico - Pasteles Caseros. Todos los derechos reservados.
             </p>
             <p className="text-gray-500 text-xs">
-              Hecho con ❤️ en Puebla, México
+              Hecho con Amor❤️ en Puebla, México
             </p>
           </div>
         </div>

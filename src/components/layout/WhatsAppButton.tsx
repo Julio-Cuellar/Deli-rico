@@ -2,7 +2,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 
 export function WhatsAppButton() {
   const phoneNumber = '+522481059236'; 
-  const message = '¡Hola! Me interesa conocer más sobre sus pasteles caseros 🎂';
+  const message = '¡Hola! Me interesa conocer más sobre sus pasteles caseros';
   
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
