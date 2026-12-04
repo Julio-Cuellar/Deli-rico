@@ -1,4 +1,4 @@
-import { FaWhatsapp, FaFacebook, FaInstagram, FaPhone, FaEnvelope, FaMapMarkerAlt, FaClock } from 'react-icons/fa';
+import { FaWhatsapp, FaFacebook, FaInstagram, FaPhone, FaMapMarkerAlt, FaClock } from 'react-icons/fa';
 
 export function Footer() {
   return (

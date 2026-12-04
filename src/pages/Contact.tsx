@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { FaWhatsapp, FaPhone, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaWhatsapp, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
 
 export function Contact() {
   const [formData, setFormData] = useState({
